@@ -9,6 +9,6 @@ Get Arriba.Web Node Module Dependencies
 `In Directory elfie-arriba\Arriba\Arriba.Web`  
 `npm install`  
 
-Build Arriba
+Build Arriba  
 `In Directory elfie-arriba\Arriba\Arriba`  
 `build.cmd`  
