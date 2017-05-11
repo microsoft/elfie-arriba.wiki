@@ -1,4 +1,4 @@
-Here's how you get your own CSV data into Arriba and the website in under 10 minutes.
+Here's how to get Arriba and the website running on your machine with sample CSV data in under five minutes.
 
 ## [Enlist and Build Arriba](https://github.com/Microsoft/elfie-arriba/wiki/Arriba-Enlist-and-Build)
 
@@ -9,9 +9,7 @@ All columns are sorted and indexed by default, for instant search.
 
 From a Command Prompt:  
 `PUSHD ~\elfie-arriba\Arriba\bin\Release`  
-`Arriba.Csv /mode:build /table:<TableName> /csvPath:<csvFilePath> /maximumCount:<rowLimitForTable>`  
-`Arriba.Csv /mode:append /table:<TableName> /csvPath:<csvWithExtraRows>`  
-`Arriba.Csv /mode:decorate /table:<TableName> /csvPath:<csvWithExtraColumnsForKnownRows>`  
+`Arriba.Csv /mode:build /table:Rates /csvPath:"~\elfie-arriba\Arriba\Databases\Walkthrough\iouzipcodes2011.csv /maximumCount:60000`  
 
 You can pass /settings to control column types, indexing rules, and permissions of the resulting table.
 You can also add data to Arriba tables directly via the HTTP service, which isn't shown here.
