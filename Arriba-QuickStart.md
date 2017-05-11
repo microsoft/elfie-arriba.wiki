@@ -13,6 +13,11 @@ From a Command Prompt:
 `bin\Release\Arriba.Csv.exe /mode:build /table:Rates /csvPath:"Databases\Walkthrough\PowerRatesByZIP.csv /maximumCount:60000`  
 `bin\Release\Arriba.Csv.exe /mode:decorate /table:Rates /csvPath:"Databases\Walkthrough\PopulationByZIP.csv`  
 
+[[https://github.com/Microsoft/elfie-arriba/blob/master/images/Arriba_CsvCrawl.PNG|alt=Command Line showing Arriba.Csv commands]]
+
+
+
+
 You can pass /settings to control column types, indexing rules, and permissions of the resulting table.
 You can also add data to Arriba tables directly via the HTTP service, which isn't shown here.
 
