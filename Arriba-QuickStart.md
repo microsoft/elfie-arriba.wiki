@@ -9,10 +9,11 @@ You can "decorate" existing rows with new columns or "append" rows from multiple
 All columns are sorted and indexed by default, for instant search.
 
 From a Command Prompt:  
-`PUSHD ~\elfie-arriba\Arriba`  
-`bin\Release\Arriba.Csv.exe /mode:build /table:Rates /csvPath:"Databases\Walkthrough\PowerRatesByZIP.csv /maximumCount:60000`  
-`bin\Release\Arriba.Csv.exe /mode:decorate /table:Rates /csvPath:"Databases\Walkthrough\PopulationByZIP.csv`  
-
+```
+PUSHD ~\elfie-arriba\Arriba
+bin\Release\Arriba.Csv.exe /mode:build /table:Rates /csvPath:"Databases\Walkthrough\PowerRatesByZIP.csv /maximumCount:60000
+bin\Release\Arriba.Csv.exe /mode:decorate /table:Rates /csvPath:"Databases\Walkthrough\PopulationByZIP.csv
+```
 [[https://github.com/Microsoft/elfie-arriba/blob/master/images/Arriba_CsvCrawl.PNG|alt=Command Line showing Arriba.Csv commands]]
 
 
@@ -23,17 +24,74 @@ You can also add data to Arriba tables directly via the HTTP service, which isn'
 
 ## Run the Arriba service locally
 From an *elevated* command prompt (so it can open a port):  
-`PUSHD ~\elfie-arriba\Arriba\bin\Release`  
-`Arriba.Server.exe`  
+```
+PUSHD ~\elfie-arriba\Arriba\bin\Release
+Arriba.Server.exe
+```
 
 Arriba is usually hosted by IIS using the Arriba.IIS site, but the exe is useful for quick local use.
 
 ## Run the Website locally
 From a command prompt:  
-`PUSHD ~\elfie-arriba\Arriba\Arriba.Web`  
-`npm start`  
+```
+PUSHD ~\elfie-arriba\Arriba\Arriba.Web
+npm start
+```
 
 Browse to http://localhost:8080
 
+## Customize the Website
+- Make a Configuration folder [ex: Arriba\Databases\Walkthrough\Configuration]
+- Copy Arriba.Web/jsx/DefaultConfiguration.jsx there
+- Change the app name, theme color, feedback contacts, default listing columns, and more. [See Walkthrough Configuration.jsx](https://github.com/Microsoft/elfie-arriba/blob/wdg-release/Arriba/Databases/Walkthrough/Configuration/Configuration.jsx)
+```
+        ...
+        toolName: "Rates",
+
+        theme: "theme-orange",
+
+        listingDefaults: {
+            "Rates": { columns: ["ZIP", "UtilityName", "ResidentialKwhRate"], sortColumn: "ZIP", sortOrder: "asc" }
+        },
+
+        startContent: {
+            overview:(
+                <span>
+                    <b><a target="_blank" href="https://catalog.data.gov/dataset/u-s-electric-utility-companies-and-rates-look-up-by-zipcode-feb-2011-57a7c">US Electricity Rates</a></b> and <b><a target="_blank" href="https://blog.splitwise.com/2013/09/18/the-2010-us-census-population-by-zip-code-totally-free/">Population</a></b> by ZIP indexed.
+                    Need more <a href="Search.html?help=true">help</a>?
+                </span>
+            ),
+            examples: {
+                "WA": <span>See rates by ZIP for Washington.</span>,
+                "ResidentialKwhRate < 0.10": <span>Find ZIPs with power &lt; 0.10/KWh.</span>,
+            }
+        },
+        ...
+```
+
+- See [Walkthrough Configuration.jsx](https://github.com/Microsoft/elfie-arriba/blob/wdg-release/Arriba/Databases/Walkthrough/Configuration/Configuration.jsx)
+
+- Add your own JSX classes for custom details views.
+- Reference them in Configuration.jsx like:  
+```
+  import RateDetails from "./RateDetails";
+  ...
+  customDetailsProviders: {
+    "Rates": RateDetails
+  } 
+  ...
+```
+- See [Walkthrough RateDetails.jsx](https://github.com/Microsoft/elfie-arriba/blob/wdg-release/Arriba/Databases/Walkthrough/Configuration/RateDetails.jsx)
+
+## Build the customized site
+```
+PUSHD ~/elfie-arriba/Arriba
+Build.WebSite Databases\Walkthrough\Configuration
+```
+[[https://github.com/Microsoft/elfie-arriba/blob/master/images/Arriba_ThemedHome.PNG|alt=Themed Arriba Site]]
+
+[[https://github.com/Microsoft/elfie-arriba/blob/master/images/Arriba_CustomDetailsView.PNG|alt=Custom Details View]]
+
+[[https://github.com/Microsoft/elfie-arriba/blob/master/images/Arriba_ThemedWithGrid.PNG|alt=Themed Arriba Grid]]
 
 
