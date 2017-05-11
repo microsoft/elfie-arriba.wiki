@@ -8,8 +8,8 @@ Arriba will automatically create columns based on the data seen and will infer t
 All columns are sorted and indexed by default, for instant search.
 
 From a Command Prompt:  
-`PUSHD ~\elfie-arriba\Arriba\bin\Release`  
-`Arriba.Csv /mode:build /table:Rates /csvPath:"~\elfie-arriba\Arriba\Databases\Walkthrough\iouzipcodes2011.csv /maximumCount:60000`  
+`PUSHD ~\elfie-arriba\Arriba`  
+`bin\Release\Arriba.Csv.exe /mode:build /table:Rates /csvPath:"Databases\Walkthrough\PowerRatesByZIP.csv /maximumCount:60000`  
 
 You can pass /settings to control column types, indexing rules, and permissions of the resulting table.
 You can also add data to Arriba tables directly via the HTTP service, which isn't shown here.
