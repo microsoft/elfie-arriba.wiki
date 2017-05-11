@@ -12,6 +12,7 @@ From a Command Prompt:
 `Arriba.Csv /mode:build /table:<TableName> /csvPath:<csvFilePath> /maximumCount:<rowLimitForTable>`  
 `Arriba.Csv /mode:append /table:<TableName> /csvPath:<csvWithExtraRows>`  
 `Arriba.Csv /mode:decorate /table:<TableName> /csvPath:<csvWithExtraColumnsForKnownRows>`  
+
 You can pass /settings to control column types, indexing rules, and permissions of the resulting table.
 You can also add data to Arriba tables directly via the HTTP service, which isn't shown here.
 
@@ -19,12 +20,14 @@ You can also add data to Arriba tables directly via the HTTP service, which isn'
 From an *elevated* command prompt (so it can open a port):  
 `PUSHD ~\elfie-arriba\Arriba\bin\Release`  
 `Arriba.Server.exe`  
+
 Arriba is usually hosted by IIS using the Arriba.IIS site, but the exe is useful for quick local use.
 
 ## Run the Website locally
 From a command prompt:  
 `PUSHD ~\elfie-arriba\Arriba\Arriba.Web`  
 `npm start`  
+
 Browse to http://localhost:8080
 
 
