@@ -1,4 +1,5 @@
 Here's how to get Arriba and the website running on your machine with sample CSV data in under five minutes.
+These steps use the [Walkthrough Sample Data](https://github.com/Microsoft/elfie-arriba/tree/wdg-release/Arriba/Databases/Walkthrough).
 
 ## [Enlist and Build Arriba](https://github.com/Microsoft/elfie-arriba/wiki/Arriba-Enlist-and-Build)
 
