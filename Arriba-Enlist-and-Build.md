@@ -13,7 +13,7 @@ Get Arriba.Web Node Module Dependencies
 `npm install`  
 
 Build Arriba  
-`In Directory elfie-arriba\Arriba\Arriba`  
+`In Directory elfie-arriba\Arriba\`  
 `Build.cmd`  
 `Build.Website.cmd <configFolderPath>`  
 
