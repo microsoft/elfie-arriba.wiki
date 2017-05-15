@@ -1,7 +1,6 @@
 Here's how to get Arriba and the website running on your machine with sample CSV data in under five minutes.
-These steps use the [Walkthrough Sample Data](https://github.com/Microsoft/elfie-arriba/tree/wdg-release/Arriba/Databases/Walkthrough).
 
-In this example, we found CSV data for US Electricity prices by ZIP code and US Population by ZIP code. We'll build an Arriba table with the two data sets combined and explore it with the default website, and then customize the site. 
+In this example, we found [CSV data](https://github.com/Microsoft/elfie-arriba/tree/wdg-release/Arriba/Databases/Walkthrough) for US Electricity prices by ZIP code and US Population by ZIP code. We'll build an Arriba table with the two data sets combined and explore it with the default website, and then customize the site. 
 
 ## [Enlist and Build Arriba](https://github.com/Microsoft/elfie-arriba/wiki/Arriba-Enlist-and-Build)
 
@@ -35,6 +34,8 @@ Arriba.Server.exe
 ```
 
 ## Run the Website locally
+Arriba has a fast, beautiful website to help users quickly search through and explore data. Search directly for terms in any field or write structured queries. IntelliSense shows you the columns and types in your table. Inline Insights answers questions as you type the query. A configurable listing and customizable details show you matches instantly. The Grid enables quick comparisons and analytics.
+
 From a command prompt:  
 ```
 PUSHD ~\elfie-arriba\Arriba\Arriba.Web
@@ -44,6 +45,8 @@ npm start
 Browse to http://localhost:8080.
 
 ## Customize the Website
+The Arriba website is customizable, from the theme colors and the help text to the columns shown by default and the look of the details views when you click on items.
+
 - Make a Configuration folder [it's already done in: Arriba\Databases\Walkthrough\Configuration]
 - Copy Arriba.Web/jsx/DefaultConfiguration.jsx there
 - Change the app name, theme color, feedback contacts, default listing columns, and more. [See Walkthrough Configuration.jsx](https://github.com/Microsoft/elfie-arriba/blob/wdg-release/Arriba/Databases/Walkthrough/Configuration/Configuration.jsx)
