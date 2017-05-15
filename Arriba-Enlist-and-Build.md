@@ -15,6 +15,8 @@ Get Arriba.Web Node Module Dependencies
 Build Arriba  
 `In Directory elfie-arriba\Arriba\`  
 `Build.cmd`  
-`Build.Website.cmd <configFolderPath>`  
+`Build.Website.cmd <configFolderPath?>`  
 
-Arriba.Web can be customized using Configurations. Pass a configuration folder to Build.WebSite.cmd to integrate that configuration. The configuration must contain a Configuration.jsx file like Arriba\Arriba.Web\jsx\DefaultConfiguration.jsx. Copy it and customize it to change the theme colors, configure the Arriba Service URL it will query, define default queries, listing columns, sort order, and grids, and provide custom details views for particular entities. Other JSX files imported by Configuration.jsx will also be built - use this to import your custom details view classes.
+Run 'Build.WebSite.cmd' without a folder path to build the default website, which works against a local copy of the service.
+
+Add a configuration folder to change the look, branding, the service URL being queried, default columns and sort order, and other website details. See the comments in Arriba\Arriba.Web\jsx\DefaultConfiguration.jsx to see what can be configured.
