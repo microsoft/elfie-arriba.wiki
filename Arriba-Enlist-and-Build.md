@@ -19,4 +19,4 @@ Build Arriba
 
 Run 'Build.WebSite.cmd' without a folder path to build the default website, which works against a local copy of the service.
 
-Add a configuration folder to change the look, branding, the service URL being queried, default columns and sort order, and other website details. See the comments in Arriba\Arriba.Web\jsx\DefaultConfiguration.jsx to see what can be configured.
+Add a configuration folder to change the look, branding, the service URL being queried, default columns and sort order, and other website details. See the comments in [Arriba\Arriba.Web\jsx\DefaultConfiguration.jsx](https://github.com/Microsoft/elfie-arriba/blob/wdg-release/Arriba/Arriba.Web/jsx/DefaultConfiguration.jsx) to see what can be configured.
