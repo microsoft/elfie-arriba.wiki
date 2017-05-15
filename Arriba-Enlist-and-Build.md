@@ -1,18 +1,18 @@
-Install Dependencies
+### Install Dependencies
 + Install Visual Studio 2017 [Community, Enterprise]
 + Install Node.js [https://npmjs.com]
 
-Enlist in the elfie-arriba Repo  
+### Enlist in the elfie-arriba Repo  
 `git clone https://www.github.com/Microsoft/elfie-arriba`
 
-Check out the wdg-release branch (currently most active)  
+### Check out the wdg-release branch (currently most active)  
 `git checkout wdg-release`  
 
-Get Arriba.Web Node Module Dependencies  
+### Get Arriba.Web Dependencies from Node
 `In Directory elfie-arriba\Arriba\Arriba.Web`  
 `npm install`  
 
-Build Arriba  
+### Build Arriba  
 `In Directory elfie-arriba\Arriba\`  
 `Build.cmd`  
 `Build.Website.cmd <configFolderPath?>`  
