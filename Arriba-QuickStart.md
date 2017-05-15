@@ -2,7 +2,10 @@ Here's how to get Arriba and the website running on your machine with sample CSV
 
 In this example, we found [CSV data](https://github.com/Microsoft/elfie-arriba/tree/wdg-release/Arriba/Databases/Walkthrough) for US Electricity prices by ZIP code and US Population by ZIP code. We'll build an Arriba table with the two data sets combined and explore it with the default website, and then customize the site. 
 
-## [Enlist and Build Arriba](https://github.com/Microsoft/elfie-arriba/wiki/Arriba-Enlist-and-Build)
+## Enlist and Build Arriba
+See [Enlist and Build Arriba](https://github.com/Microsoft/elfie-arriba/wiki/Arriba-Enlist-and-Build) for the steps.
+Run Build.WebSite.cmd with no argument to build the default website for now.
+
 
 ## Build Arriba Tables from your CSV data. 
 Your rows must have a unique ID which is the first column or the first column containing 'ID' in the name.
