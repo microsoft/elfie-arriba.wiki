@@ -1,13 +1,17 @@
 Here's how to get Arriba and the website running on your machine with sample CSV data in under five minutes.
 These steps use the [Walkthrough Sample Data](https://github.com/Microsoft/elfie-arriba/tree/wdg-release/Arriba/Databases/Walkthrough).
 
+In this example, we found CSV data for US Electricity prices by ZIP code and US Population by ZIP code. We'll build an Arriba table with the two data sets combined and explore it with the default website, and then customize the site. 
+
 ## [Enlist and Build Arriba](https://github.com/Microsoft/elfie-arriba/wiki/Arriba-Enlist-and-Build)
 
 ## Build Arriba Tables from your CSV data. 
-Your rows must have a unique ID which is the first column.
+Your rows must have a unique ID which is the first column or the first column containing 'ID' in the name.
 Arriba will automatically create columns based on the data seen and will infer the column types.
-You can "decorate" existing rows with new columns or "append" rows from multiple sources.
 All columns are sorted and indexed by default, for instant search.
+Use "build" to create a new table. 
+Use "append" to add rows from additional CSVs.
+Use "decorate" to add additional columns to existing rows. In our example, we're adding population data to the rows with electricity rate data.
 
 From a Command Prompt:  
 ```
@@ -39,7 +43,7 @@ PUSHD ~\elfie-arriba\Arriba\Arriba.Web
 npm start
 ```
 
-Browse to http://localhost:8080
+Browse to http://localhost:8080.
 
 ## Customize the Website
 - Make a Configuration folder [ex: Arriba\Databases\Walkthrough\Configuration]
