@@ -22,8 +22,6 @@ bin\Release\Arriba.Csv.exe /mode:decorate /table:Rates /csvPath:"Databases\Walkt
 [[https://github.com/Microsoft/elfie-arriba/blob/master/images/Arriba_CsvCrawl.PNG|alt=Command Line showing Arriba.Csv commands]]
 
 
-
-
 You can pass /settings to control column types, indexing rules, and permissions of the resulting table.
 You can also add data to Arriba tables directly via the HTTP service, which isn't shown here.
 
@@ -46,7 +44,7 @@ npm start
 Browse to http://localhost:8080.
 
 ## Customize the Website
-- Make a Configuration folder [ex: Arriba\Databases\Walkthrough\Configuration]
+- Make a Configuration folder [it's already done in: Arriba\Databases\Walkthrough\Configuration]
 - Copy Arriba.Web/jsx/DefaultConfiguration.jsx there
 - Change the app name, theme color, feedback contacts, default listing columns, and more. [See Walkthrough Configuration.jsx](https://github.com/Microsoft/elfie-arriba/blob/wdg-release/Arriba/Databases/Walkthrough/Configuration/Configuration.jsx)
 ```
