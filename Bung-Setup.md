@@ -1,0 +1,71 @@
+Bung is a configured version of Arriba.Web providing instant search for work items from Visual Studio Online, TFS, or other sources. 
+
+This repository has:
+- Arriba.TfsWorkItemCrawler, run to get new and changed work items and index them.
+- Arriba.Web\parts.optional\WorkItemDetails, with a default details view for WorkItems.
+- Databases\WDGIS, which contains an example configuration for a VSO database.
+
+## Creating a Configuration
+To index your own VSO database, you need to create a configuration.
+
+- Make a copy of Databases\WDGIS for your instance.
+- Edit config.json. Set the arribaTable, itemCountLimit, readers, and itemDatabaseName.
+- Edit Configuration\Configuration.jsx. Replace 'WDGIS' with your itemDatabase name. Fix the directLinkUrl.
+
+## Run the first Crawl
+- From an elevated prompt, run `Arriba\bin\Release\Arriba.Server.exe`.
+- Run `Arriba\Tools\bin\Release\Arriba.TfsWorkItemCrawler <YourConfigName> -i`
+
+## Build and Try the Website
+- From the Arriba folder, run `Build.Website.cmd Databases\<YourConfigName>\Configuration`
+- From Arriba.Web, run `npm start`
+- Open the site and see how it looks (in Chrome or IE; Edge won't allow localhost XHRs)
+
+Build.WebSite.cmd copies your configuration into Arriba.Web\Configuration so that webpack can build it.
+It will copy changes back from Arriba.Web\Configuration to your source folder to try to prevent you from losing changes.
+The 'npm start' development web server watches for file changes and will rebuild and update the site as you change files.
+Edit the copy of the files in Arriba.Web\Configuration to see the site update immediately.
+
+## Finish configuring settings
+- Finish editing Databases\<YourConfigName>\Configuration\Configuration.jsx. Set a good feedback alias, default columns, a good access denied request URL, and any default Grids you want.
+- Finish editing Databases\<YourConfigName>\config.json. Set the readers to the same groups which have read access to your items in VSO itself [under the Settings gear in the VSO UI]. 
+
+## Customize the Work Item Details view
+- Copy Arriba.Web\parts.optional\WorkItemDetails\WorkItemDetails.jsx into Databases\<YourConfigName>\Configuration and rename it.
+- Replace "./" with "../parts.optiona/WorkItemDetails/".
+- Replace "../../parts" with "../parts".
+- Add your own JSX classes to abstract components, if desired.
+- In Configuration.jsx, import your Details class and reference it in 'customDetailsProviders'
+- Run Build.WebSite.cmd to copy your configuration into Arriba.Web.
+
+## Deployment Pre-Work
+- Find an appropriate service account to crawl your VSO database and ensure it has permission to read from VSO via Azure Active Directory [AAD].
+- Find a Windows Server 2012 R2+ server to host the site.
+- Choose a name for the server and register a short name (CNAME) on your network if desired.
+- Get an SSL certificate for the fully qualified and short names of your server.
+- Create a Production folder and file share on your server which you can write to.
+
+- Edit config.json to give crawler write access to the service account ("owners:"), and to set the arribaServiceUrl to your real service name (https://YourShortName:42785).
+- Edit Configuration.jsx to set the service URL to your real service name.
+
+## Deploy Your Instance
+- From Arriba, run:
+```
+Build.cmd <YourConfigName>
+Deploy.cmd <YourServerName> bung
+```
+
+- On the server, from PowerShell:
+```
+Import-Module "<ProductionFolderPath>\Configuration\InstallArriba.psm1"
+Install-Arriba -ProductionFolder <ProductionFolderPath> -CertificateFilePath <YourSslCertificate>
+```
+
+This should install IIS with the required features, add an HTTP site to redirect to HTTPS, add an HTTPS site pointing to Arriba.Web, add an HTTPS service on port 42785 pointing to Arriba.IIS, and open the required firewall ports.
+
+## Verify Crawling
+- Run a command prompt as the service account.
+- From Production\bin\Release, run: `Arriba.TfsWorkItemCrawler <YourDbName> -i`
+- Verify no errors.
+- Create a scheduled task to crawl every 15-60 minutes.
+- Run the task and verify it succeeds.
