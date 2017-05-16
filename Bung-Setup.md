@@ -26,6 +26,8 @@ It will copy changes back from Arriba.Web\Configuration to your source folder to
 The 'npm start' development web server watches for file changes and will rebuild and update the site as you change files.
 Edit the copy of the files in Arriba.Web\Configuration to see the site update immediately.
 
+[[https://github.com/Microsoft/elfie-arriba/blob/master/images/Bung_StartScreen.PNG|alt=Bung Start Screen]]
+
 ## Finish configuring settings
 - Finish editing Databases\<YourConfigName>\Configuration\Configuration.jsx. Set a good feedback alias, default columns, a good access denied request URL, and any default Grids you want.
 - Finish editing Databases\<YourConfigName>\config.json. Set the readers to the same groups which have read access to your items in VSO itself [under the Settings gear in the VSO UI]. 
@@ -37,6 +39,8 @@ Edit the copy of the files in Arriba.Web\Configuration to see the site update im
 - Add your own JSX classes to abstract components, if desired.
 - In Configuration.jsx, import your Details class and reference it in 'customDetailsProviders'
 - Run Build.WebSite.cmd to copy your configuration into Arriba.Web.
+
+[[https://github.com/Microsoft/elfie-arriba/blob/master/images/Bung_DetailsView.PNG|alt=Bung Details View]]
 
 ## Deployment Pre-Work
 - Find an appropriate service account to crawl your VSO database and ensure it has permission to read from VSO via Azure Active Directory [AAD].
