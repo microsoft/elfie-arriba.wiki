@@ -9,11 +9,11 @@
 `git checkout wdg-release`  
 
 ### Get Arriba.Web Dependencies from Node
-In Directory elfie-arriba\Arriba\Arriba.Web
+In Directory elfie-arriba\Arriba\Arriba.Web:  
 `npm install`  
 
 ### Build Arriba  
-In Directory elfie-arriba\Arriba\  
+In Directory elfie-arriba\Arriba:   
 ```
 Build.cmd
 cd Arriba.Web
