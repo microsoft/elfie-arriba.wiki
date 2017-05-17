@@ -1,9 +1,9 @@
 Bung is a configured version of Arriba.Web providing instant search for work items from Visual Studio Online, TFS, or other sources. 
 
 This repository has:
-- Arriba.TfsWorkItemCrawler, run to get new and changed work items and index them.
-- Arriba.Web\parts.optional\WorkItemDetails, with a default details view for WorkItems.
-- Databases\WDGIS, which contains an example configuration for a VSO database.
+- [Arriba.TfsWorkItemCrawler](https://github.com/Microsoft/elfie-arriba/tree/master/Arriba/Tools/Arriba.TfsWorkItemCrawler), run to get new and changed work items and index them.
+- [Arriba.Web\parts.optional\WorkItemDetails](https://github.com/Microsoft/elfie-arriba/tree/master/Arriba/Arriba.Web/parts.optional/WorkItemDetails), with a default details view for WorkItems.
+- [Databases\WDGIS](https://github.com/Microsoft/elfie-arriba/tree/master/Arriba/Databases/WDGIS), which contains an example configuration for a VSO database.
 
 ## Creating a Configuration
 To index your own VSO database, you need to create a configuration.
@@ -33,7 +33,7 @@ Edit the copy of the files in Arriba.Web\Configuration to see the site update im
 - Finish editing Databases\<YourConfigName>\config.json. Set the readers to the same groups which have read access to your items in VSO itself [under the Settings gear in the VSO UI]. 
 
 ## Customize the Work Item Details view
-- Copy Arriba.Web\parts.optional\WorkItemDetails\WorkItemDetails.jsx into Databases\<YourConfigName>\Configuration and rename it.
+- Copy [Arriba.Web\parts.optional\WorkItemDetails\WorkItemDetails.jsx](https://github.com/Microsoft/elfie-arriba/blob/master/Arriba/Arriba.Web/parts.optional/WorkItemDetails/WorkItemDetails.jsx) into Databases\<YourConfigName>\Configuration and rename it.
 - Replace "./" with "../parts.optional/WorkItemDetails/".
 - Replace "../../parts" with "../parts".
 - Add your own JSX classes to abstract components, if desired.
