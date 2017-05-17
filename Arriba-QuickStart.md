@@ -1,6 +1,6 @@
 Here's how to get Arriba and the website running on your machine with sample CSV data in under five minutes.
 
-In this example, we found [CSV data](https://github.com/Microsoft/elfie-arriba/tree/wdg-release/Arriba/Databases/Walkthrough) for US Electricity prices by ZIP code and US Population by ZIP code. We'll build an Arriba table with the two data sets combined and explore it with the default website, and then customize the site. 
+In this example, we found [CSV data](https://github.com/Microsoft/elfie-arriba/tree/master/Arriba/Databases/Walkthrough) for US Electricity prices by ZIP code and US Population by ZIP code. We'll build an Arriba table with the two data sets combined and explore it with the default website, and then customize the site. 
 
 ## Enlist and Build Arriba
 See [Enlist and Build Arriba](https://github.com/Microsoft/elfie-arriba/wiki/Arriba-Enlist-and-Build) for the steps.
@@ -52,7 +52,7 @@ The Arriba website is customizable, from the theme colors and the help text to t
 
 - Make a Configuration folder [it's already done in: Arriba\Databases\Walkthrough\Configuration]
 - Copy Arriba.Web/jsx/DefaultConfiguration.jsx there
-- Change the app name, theme color, feedback contacts, default listing columns, and more. [See Walkthrough Configuration.jsx](https://github.com/Microsoft/elfie-arriba/blob/wdg-release/Arriba/Databases/Walkthrough/Configuration/Configuration.jsx)
+- Change the app name, theme color, feedback contacts, default listing columns, and more. [See Walkthrough Configuration.jsx](https://github.com/Microsoft/elfie-arriba/blob/master/Arriba/Databases/Walkthrough/Configuration/Configuration.jsx)
 ```
         ...
         toolName: "Rates",
@@ -90,7 +90,7 @@ The Arriba website is customizable, from the theme colors and the help text to t
   } 
   ...
 ```
-- See [Walkthrough RateDetails.jsx](https://github.com/Microsoft/elfie-arriba/blob/wdg-release/Arriba/Databases/Walkthrough/Configuration/RateDetails.jsx)
+- See [Walkthrough RateDetails.jsx](https://github.com/Microsoft/elfie-arriba/blob/master/Arriba/Databases/Walkthrough/Configuration/RateDetails.jsx)
 
 ## Build the customized site
 ```
