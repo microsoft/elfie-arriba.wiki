@@ -50,14 +50,12 @@ Browse to http://localhost:8080.
 ## Customize the Website
 The Arriba website is customizable, from the theme colors and the help text to the columns shown by default and the look of the details views when you click on items.
 
-- Make a Configuration folder [it's already done in: Arriba\Databases\Walkthrough\Configuration]
-- Copy Arriba.Web/jsx/DefaultConfiguration.jsx there
-- Change the app name, theme color, feedback contacts, default listing columns, and more. [See Walkthrough Configuration.jsx](https://github.com/Microsoft/elfie-arriba/blob/master/Arriba/Databases/Walkthrough/Configuration/Configuration.jsx)
+- Copy Arriba.Web/configuration.default to a new Configuration folder [it's already done in: Arriba\Databases\Walkthrough\Configuration]
+- In theme.scss, change the theme color (uncomment the second block for orange).
+- In Configuration.jsx, change the app name, feedback contacts, default listing columns, and more. [See Walkthrough Configuration.jsx](https://github.com/Microsoft/elfie-arriba/blob/master/Arriba/Databases/Walkthrough/Configuration/Configuration.jsx)
 ```
         ...
         toolName: "Rates",
-
-        theme: "theme-orange",
 
         listingDefaults: {
             "Rates": { columns: ["ZIP", "UtilityName", "ResidentialKwhRate"], sortColumn: "ZIP", sortOrder: "asc" }
