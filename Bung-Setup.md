@@ -34,7 +34,7 @@ Edit the copy of the files in Arriba.Web\Configuration to see the site update im
 
 ## Customize the Work Item Details view
 - Copy Arriba.Web\parts.optional\WorkItemDetails\WorkItemDetails.jsx into Databases\<YourConfigName>\Configuration and rename it.
-- Replace "./" with "../parts.optiona/WorkItemDetails/".
+- Replace "./" with "../parts.optional/WorkItemDetails/".
 - Replace "../../parts" with "../parts".
 - Add your own JSX classes to abstract components, if desired.
 - In Configuration.jsx, import your Details class and reference it in 'customDetailsProviders'
