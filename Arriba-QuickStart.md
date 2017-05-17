@@ -94,8 +94,8 @@ The Arriba website is customizable, from the theme colors and the help text to t
 
 ## Build the customized site
 ```
-PUSHD ~/elfie-arriba/Arriba
-Build.WebSite Databases\Walkthrough\Configuration
+PUSHD ~/elfie-arriba/Arriba/Arriba.Web
+node build.js Databases\Walkthrough\Configuration
 ```
 [[https://github.com/Microsoft/elfie-arriba/blob/master/images/Arriba_ThemedHome.PNG|alt=Themed Arriba Site]]
 
