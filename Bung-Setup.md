@@ -17,7 +17,7 @@ To index your own VSO database, you need to create a configuration.
 - Run `Arriba\Tools\bin\Release\Arriba.TfsWorkItemCrawler <YourConfigName> -i`
 
 ## Build and Try the Website
-- From the Arriba folder, run `Build.Website.cmd Databases\<YourConfigName>\Configuration`
+- From the Arriba.Web folder, run `node build.js ..\Databases\<YourConfigName>\Configuration`
 - From Arriba.Web, run `npm start`
 - Open the site and see how it looks (in Chrome or IE; Edge won't allow localhost XHRs)
 
