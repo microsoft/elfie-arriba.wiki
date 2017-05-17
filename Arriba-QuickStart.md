@@ -4,7 +4,7 @@ In this example, we found [CSV data](https://github.com/Microsoft/elfie-arriba/t
 
 ## Enlist and Build Arriba
 See [Enlist and Build Arriba](https://github.com/Microsoft/elfie-arriba/wiki/Arriba-Enlist-and-Build) for the steps.
-Run Build.WebSite.cmd with no argument to build the default website for now.
+Run `node build.js` with no argument to build the default website for now.
 
 
 ## Build Arriba Tables from your CSV data. 
