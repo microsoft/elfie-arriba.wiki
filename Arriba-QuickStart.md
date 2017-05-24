@@ -30,7 +30,7 @@ You can also add data to Arriba tables directly via the HTTP service, which isn'
 ## Run the Arriba service locally
 Arriba has an HTTP service which responds to queries. In production it's hosted by IIS using the Arriba.IIS site, but there's a command line version for local debugging, Arriba.Server.exe. You can secure the site with Windows authentication and set table, row, and column permissions. You can upload new data, delete rows, and administer tables via the service as well.
 
-From an *elevated* command prompt (so it can open a port):  
+From an ***elevated*** command prompt (so it can open port 42784):  
 ```
 PUSHD ~\elfie-arriba\Arriba\bin\Release
 Arriba.Server.exe
