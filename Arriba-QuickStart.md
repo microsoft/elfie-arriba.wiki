@@ -1,4 +1,4 @@
-Here's how to get Arriba and the website running on your machine with sample CSV data in under five minutes.
+Here's how to get Arriba and the website running on your machine with sample CSV data in around 15 minutes.
 
 In this example, we found [CSV data](https://github.com/Microsoft/elfie-arriba/tree/master/Arriba/Databases/Walkthrough) for US Electricity prices by ZIP code and US Population by ZIP code. We'll build an Arriba table with the two data sets combined and explore it with the default website, and then customize the site. 
 
