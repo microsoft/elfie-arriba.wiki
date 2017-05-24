@@ -27,7 +27,7 @@ bin\Release\Arriba.Csv.exe /mode:decorate /table:Rates /csvPath:"Databases\Walkt
 You can pass /settings to control column types, indexing rules, and permissions of the resulting table. See [SampleSettings.json](https://github.com/Microsoft/elfie-arriba/blob/master/Arriba/Databases/Walkthrough/Settings.json) for an example.
 You can also add data to Arriba tables directly via the HTTP service, which isn't shown here.
 
-Your data is written to a 'DiskCache' folder, two folders up from Arriba.Csv.exe [so, in Arriba\DiskCache\Tables\<TableName>. Just delete the table folder to delete the table.
+Your data is written to a 'DiskCache' folder, two folders up from Arriba.Csv.exe [so, in Arriba\DiskCache\Tables\<TableName>. Just delete the table folder to delete the table. **You need to restart Arriba.Server.exe if you re-create a table with the same name.**
 
 ## Run the Arriba service locally
 Arriba has an HTTP service which responds to queries. In production it's hosted by IIS using the Arriba.IIS site, but there's a command line version for local debugging, Arriba.Server.exe. You can secure the site with Windows authentication and set table, row, and column permissions. You can upload new data, delete rows, and administer tables via the service as well.
