@@ -24,7 +24,7 @@ bin\Release\Arriba.Csv.exe /mode:decorate /table:Rates /csvPath:"Databases\Walkt
 [[https://github.com/Microsoft/elfie-arriba/blob/master/images/Arriba_CsvCrawl.PNG|alt=Command Line showing Arriba.Csv commands]]
 
 
-You can pass /settings to control column types, indexing rules, and permissions of the resulting table.
+You can pass /settings to control column types, indexing rules, and permissions of the resulting table. See [SampleSettings.json](https://github.com/Microsoft/elfie-arriba/blob/master/Arriba/Databases/Walkthrough/Settings.json) for an example.
 You can also add data to Arriba tables directly via the HTTP service, which isn't shown here.
 
 Your data is written to a 'DiskCache' folder, two folders up from Arriba.Csv.exe [so, in Arriba\DiskCache\Tables\<TableName>. Just delete the table folder to delete the table.
