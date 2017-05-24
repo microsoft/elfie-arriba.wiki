@@ -47,7 +47,7 @@ PUSHD ~\elfie-arriba\Arriba\Arriba.Web
 npm start
 ```
 
-Browse to http://localhost:8080.
+Browse to http://localhost:8080. [Note: Edge won't browse to localhost correctly; Chrome and IE work properly.]
 
 ## Customize the Website
 The Arriba website is customizable, from the theme colors and the help text to the columns shown by default and the look of the details views when you click on items.
