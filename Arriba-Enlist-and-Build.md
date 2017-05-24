@@ -5,9 +5,6 @@
 ### Enlist in the elfie-arriba Repo  
 `git clone https://www.github.com/Microsoft/elfie-arriba`
 
-### Check out the wdg-release branch (currently most active)  
-`git checkout wdg-release`  
-
 ### Get Arriba.Web Dependencies from Node
 In Directory elfie-arriba\Arriba\Arriba.Web:  
 `npm install`  
