@@ -3,14 +3,14 @@ Bung is a configured version of Arriba.Web providing instant search for work ite
 This repository has:
 - [Arriba.TfsWorkItemCrawler](https://github.com/Microsoft/elfie-arriba/tree/master/Arriba/Tools/Arriba.TfsWorkItemCrawler), run to get new and changed work items and index them.
 - [Arriba.Web\parts.optional\WorkItemDetails](https://github.com/Microsoft/elfie-arriba/tree/master/Arriba/Arriba.Web/parts.optional/WorkItemDetails), with a default details view for WorkItems.
-- [Databases\WDGIS](https://github.com/Microsoft/elfie-arriba/tree/master/Arriba/Databases/WDGIS), which contains an example configuration for a VSO database.
+- [Databases\Louvau](https://github.com/Microsoft/elfie-arriba/tree/master/Arriba/Databases/Louvau), which contains an example configuration for a VSO database.
 
 ## Creating a Configuration
 To index your own VSO database, you need to create a configuration.
 
-- Make a copy of Databases\WDGIS for your instance.
+- Make a copy of Databases\Louvau for your instance.
 - Edit config.json. Set the arribaTable, itemCountLimit, readers, and itemDatabaseName.
-- Edit Configuration\Configuration.jsx. Replace 'WDGIS' with your itemDatabase name. Fix the directLinkUrl.
+- Edit Configuration\Configuration.jsx. Replace 'Louvau' with your itemDatabase name. Fix the directLinkUrl.
 
 ## Run the first Crawl
 - From an elevated prompt, run `Arriba\bin\Release\Arriba.Server.exe`.
