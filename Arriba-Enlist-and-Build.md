@@ -15,14 +15,10 @@ The engine builds Arriba.dll, Arriba.Server.exe (a console app service host), an
 The website build copies a Configuration folder into Arriba.Web\configuration and then creates a JavaScript "bundle" which contains the site logic along with your configuration (your theme color, site name, custom details views, and so on).
 
 To Build the Arriba Engine:
-```
-elfie-arriba\Arriba\Build.cmd
-```
+`elfie-arriba\Arriba\Build.cmd`
 
 To Build the Arriba.Web website:
-cd Arriba.Web
-node build.js <configFolderPath>
-```
+`elfie-arriba\Arriba\Arriba.Web\node build.js <configFolderPath>`
 
 Run 'node build.js configuration.default' to build the default, unthemed website, which will call the Arriba service on the same machine as the site.
 
