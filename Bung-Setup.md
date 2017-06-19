@@ -72,7 +72,11 @@ Note: Currently the Web Platform Installer step doesn't wait to complete. If it 
 
 ## Verify Crawling on your server
 - On the server, run a command prompt as the service account.
-- From Production\bin\Release, run: `Arriba.TfsWorkItemCrawler <YourDbName> -i`
+- From Production\bin\Release:
+- Run `Arriba.Csv /mode:setCreators /users:u:DOMAIN\ServiceAccount` to give your service account create permissions.
+- Run: `Arriba.TfsWorkItemCrawler <YourDbName> -i` to get bugs (since last crawl, or all if no previous crawl)
 - Verify no errors.
 - Create a scheduled task to crawl every 15-60 minutes.
 - Run the task and verify it succeeds.
+
+If you see errors, verify that IIS_IUSRS can write to the Production\DiskCache folder, 'Windows Authentication' is enabled for Arriba.IIS, and your crawl account has table create permissions.
