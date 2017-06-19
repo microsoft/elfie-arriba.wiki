@@ -12,12 +12,12 @@ To index your own VSO database, you need to create a configuration.
 - Edit config.json. Set the arribaTable, itemCountLimit, readers, and itemDatabaseName.
 - Edit Configuration\Configuration.jsx. Replace 'Louvau' with your itemDatabase name. Fix the directLinkUrl.
 
-## Run the first Crawl
+## Run the first Crawl on your development machine
 - In the Arriba folder, run "Build.cmd bung" to get the Crawler copied into the bin\Release folder.
 - From an elevated prompt, run `Arriba\bin\Release\Arriba.Server.exe`.
 - Run `Arriba\bin\Release\Arriba.TfsWorkItemCrawler <YourConfigName> -i`
 
-## Build and Try the Website
+## Build and Try the Website on your development machine
 - From the Arriba.Web folder, run `node build.js ..\Databases\<YourConfigName>\Configuration`
 - From Arriba.Web, run `npm start`
 - Open the site and see how it looks (in Chrome or IE; Edge won't allow localhost XHRs)
@@ -53,7 +53,7 @@ Edit the copy of the files in Arriba.Web\Configuration to see the site update im
 - Edit config.json to give crawler write access to the service account ("owners:"), and to set the arribaServiceUrl to your real service name (https://YourShortName:42785).
 - Edit Configuration.jsx to set the service URL to your real service name.
 
-## Deploy Your Instance
+## Deploy Your Instance to your server
 - From Arriba, run:
 ```
 Build.cmd <YourConfigName> bung
@@ -70,7 +70,7 @@ This should install IIS with the required features, add an HTTP site to redirect
 
 Note: Currently the Web Platform Installer step doesn't wait to complete. If it doesn't finish correctly, run the WebPlatformInstaller.msi (downloaded into Production\Configuration) manually and then run it and add the "URL Rewrite 2.0" component.
 
-## Verify Crawling
+## Verify Crawling on your server
 - On the server, run a command prompt as the service account.
 - From Production\bin\Release, run: `Arriba.TfsWorkItemCrawler <YourDbName> -i`
 - Verify no errors.
