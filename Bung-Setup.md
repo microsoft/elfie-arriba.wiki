@@ -56,7 +56,8 @@ Edit the copy of the files in Arriba.Web\Configuration to see the site update im
 ## Deploy Your Instance to your server
 - From Arriba, run:
 ```
-Build.cmd <YourConfigName> bung
+Build.cmd bung
+Arriba.Web\node build.js <YourConfigFolderPath>
 Deploy.cmd <YourServerName> bung
 ```
 
