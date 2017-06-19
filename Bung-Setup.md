@@ -55,7 +55,7 @@ Edit the copy of the files in Arriba.Web\Configuration to see the site update im
 ## Deploy Your Instance
 - From Arriba, run:
 ```
-Build.cmd <YourConfigName>
+Build.cmd <YourConfigName> bung
 Deploy.cmd <YourServerName> bung
 ```
 
@@ -66,6 +66,8 @@ Install-Arriba -ProductionFolder <ProductionFolderPath> -CertificateFilePath <Yo
 ```
 
 This should install IIS with the required features, add an HTTP site to redirect to HTTPS, add an HTTPS site pointing to Arriba.Web, add an HTTPS service on port 42785 pointing to Arriba.IIS, and open the required firewall ports.
+
+Note: Currently the Web Platform Installer step doesn't wait to complete. If it doesn't finish correctly, run the WebPlatformInstaller.msi (downloaded into Production\Configuration) manually and then run it and add the "URL Rewrite 2.0" component.
 
 ## Verify Crawling
 - Run a command prompt as the service account.
