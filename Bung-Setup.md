@@ -6,11 +6,11 @@ This repository has:
 - [Databases\Louvau](https://github.com/Microsoft/elfie-arriba/tree/master/Arriba/Databases/Louvau), which contains an example configuration for a VSO database.
 
 ## Creating a Configuration
-To index your own VSO database, you need to create a configuration.
+To index your own VSO database, you need to create a configuration. This tells Arriba where to crawl items from, who should have access, and how you want the website themed.
 
-- Make a copy of Databases\Louvau for your instance.
-- Edit config.json. Set the arribaTable, itemCountLimit, readers, and itemDatabaseName.
-- Edit Configuration\Configuration.jsx. Replace 'Louvau' with your itemDatabase name. Fix the directLinkUrl.
+- Make a copy of the Arriba\Databases\Louvau folder for your configuration (ex: Arriba\Databases\YourProject).
+- Edit config.json. Fix the arribaTable, itemCountLimit, owners, readers, and itemDatabase name for your VSO database.
+- Edit Configuration\Configuration.jsx. Replace 'Louvau' and 'Bung' with your itemDatabase name. Fix the directLinkUrl.
 
 ## Run the first Crawl on your development machine
 - In the Arriba folder, run "Build.cmd bung" to get the Crawler copied into the bin\Release folder.
@@ -20,12 +20,11 @@ To index your own VSO database, you need to create a configuration.
 ## Build and Try the Website on your development machine
 - From the Arriba.Web folder, run `node build.js ..\Databases\<YourConfigName>\Configuration`
 - From Arriba.Web, run `npm start`
-- Open the site and see how it looks (in Chrome or IE; Edge won't allow localhost XHRs)
+- Open the site and see how it looks (in Chrome or IE; Edge won't allow the localhost website to query the localhost service)
 
-Build.WebSite.cmd copies your configuration into Arriba.Web\Configuration so that webpack can build it.
-It will copy changes back from Arriba.Web\Configuration to your source folder to try to prevent you from losing changes.
-The 'npm start' development web server watches for file changes and will rebuild and update the site as you change files.
-Edit the copy of the files in Arriba.Web\Configuration to see the site update immediately.
+'build.js' copies your Configuration folder to Arriba.Web\Configuration, and then builds a JavaScript "bundle" with the website logic and your customizations and theming. It copies changes to the Arriba.Web\Configuration folder back to where they came from, so you can edit the copy in Arriba.Web directly without losing work. The Arriba.Web\Configuration folder will not be checked in by git, so you can't accidentally publish your configuration to GitHub.
+
+'npm start' runs a development web server to serve the website as http://localhost:8080, and it will watch for changes to the website files and automatically update the site in the browser as they change. This means if you edit the configuration in Arriba.Web\Configuration, you can save the files and see changes immediately.
 
 [[https://github.com/Microsoft/elfie-arriba/blob/master/images/Bung_StartScreen.PNG|alt=Bung Start Screen]]
 
