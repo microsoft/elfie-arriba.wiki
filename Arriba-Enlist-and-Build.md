@@ -9,14 +9,21 @@
 In Directory elfie-arriba\Arriba\Arriba.Web:  
 `npm install`  
 
-### Build Arriba  
-In Directory elfie-arriba\Arriba:   
+### Build Arriba
+The Arriba build has two parts - building the Arriba engine and building the Arriba.Web website.
+The engine builds Arriba.dll, Arriba.Server.exe (a console app service host), and Arriba.IIS (an IIS-hostable service host).
+The website build copies a Configuration folder into Arriba.Web\configuration and then creates a JavaScript "bundle" which contains the site logic along with your configuration (your theme color, site name, custom details views, and so on).
+
+To Build the Arriba Engine:
 ```
-Build.cmd
+elfie-arriba\Arriba\Build.cmd
+```
+
+To Build the Arriba.Web website:
 cd Arriba.Web
-node build.js <configFolderPath?>
+node build.js <configFolderPath>
 ```
 
-Run 'node build.js' without a folder path to build the default website, which works against a local copy of the service.
+Run 'node build.js configuration.default' to build the default, unthemed website, which will call the Arriba service on the same machine as the site.
 
-Add a configuration folder to change the look, branding, the service URL being queried, default columns and sort order, and other website details. See the comments in [Arriba\Arriba.Web\jsx\DefaultConfiguration.jsx](https://github.com/Microsoft/elfie-arriba/blob/wdg-release/Arriba/Arriba.Web/jsx/DefaultConfiguration.jsx) to see what can be configured.
+You can copy Arriba\Arriba.Web\configuration.default to another folder and then customize it to change the site name and theme color, default listing columns and sort orders, details view shown per table, feedback e-mail addresses, access denied message, sample queries, and more. See the comments in [Arriba\Arriba.Web\configuration.default\Configuration.jsx](https://github.com/Microsoft/elfie-arriba/blob/master/Arriba/Arriba.Web/configuration.default/Configuration.jsx) to see what can be configured.
