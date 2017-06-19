@@ -13,8 +13,9 @@ To index your own VSO database, you need to create a configuration.
 - Edit Configuration\Configuration.jsx. Replace 'Louvau' with your itemDatabase name. Fix the directLinkUrl.
 
 ## Run the first Crawl
+- In the Arriba folder, run "Build.cmd bung" to get the Crawler copied into the bin\Release folder.
 - From an elevated prompt, run `Arriba\bin\Release\Arriba.Server.exe`.
-- Run `Arriba\Tools\bin\Release\Arriba.TfsWorkItemCrawler <YourConfigName> -i`
+- Run `Arriba\bin\Release\Arriba.TfsWorkItemCrawler <YourConfigName> -i`
 
 ## Build and Try the Website
 - From the Arriba.Web folder, run `node build.js ..\Databases\<YourConfigName>\Configuration`
@@ -34,11 +35,11 @@ Edit the copy of the files in Arriba.Web\Configuration to see the site update im
 
 ## Customize the Work Item Details view
 - Copy [Arriba.Web\parts.optional\WorkItemDetails\WorkItemDetails.jsx](https://github.com/Microsoft/elfie-arriba/blob/master/Arriba/Arriba.Web/parts.optional/WorkItemDetails/WorkItemDetails.jsx) into Databases\<YourConfigName>\Configuration and rename it.
-- Replace "./" with "../parts.optional/WorkItemDetails/".
-- Replace "../../parts" with "../parts".
+- In WorkItemDetails.jsx, replace "./" with "../parts.optional/WorkItemDetails/".
+- In WorkItemDetails.jsx, replace "../../parts" with "../parts".
 - Add your own JSX classes to abstract components, if desired.
 - In Configuration.jsx, import your Details class and reference it in 'customDetailsProviders'
-- Run Build.WebSite.cmd to copy your configuration into Arriba.Web.
+- From Arriba.Web, run "node build.js <YourConfigFolderPath>" to build Arriba.Web for your configuration.
 
 [[https://github.com/Microsoft/elfie-arriba/blob/master/images/Bung_DetailsView.PNG|alt=Bung Details View]]
 
@@ -46,7 +47,7 @@ Edit the copy of the files in Arriba.Web\Configuration to see the site update im
 - Find an appropriate service account to crawl your VSO database and ensure it has permission to read from VSO via Azure Active Directory [AAD].
 - Find a Windows Server 2012 R2+ server to host the site.
 - Choose a name for the server and register a short name (CNAME) on your network if desired.
-- Get an SSL certificate for the fully qualified and short names of your server.
+- Get an SSL certificate. Make sure to get the short and fully qualified forms of the physical machine name and CNAME.
 - Create a Production folder and file share on your server which you can write to.
 
 - Edit config.json to give crawler write access to the service account ("owners:"), and to set the arribaServiceUrl to your real service name (https://YourShortName:42785).
@@ -70,7 +71,7 @@ This should install IIS with the required features, add an HTTP site to redirect
 Note: Currently the Web Platform Installer step doesn't wait to complete. If it doesn't finish correctly, run the WebPlatformInstaller.msi (downloaded into Production\Configuration) manually and then run it and add the "URL Rewrite 2.0" component.
 
 ## Verify Crawling
-- Run a command prompt as the service account.
+- On the server, run a command prompt as the service account.
 - From Production\bin\Release, run: `Arriba.TfsWorkItemCrawler <YourDbName> -i`
 - Verify no errors.
 - Create a scheduled task to crawl every 15-60 minutes.
