@@ -11,8 +11,8 @@ In Directory elfie-arriba\Arriba\Arriba.Web:
 
 ### Build Arriba
 The Arriba build has two parts - building the Arriba engine and building the Arriba.Web website.  
-The engine builds Arriba.dll, Arriba.Server.exe (a console app service host), and Arriba.IIS (an IIS-hostable service host).  
-The website build copies a Configuration folder into Arriba.Web\configuration and then creates a JavaScript "bundle" which contains the site logic along with your configuration (your theme color, site name, custom details views, and so on).
++ The engine builds Arriba.dll, Arriba.Server.exe (a console app service host), and Arriba.IIS (an IIS-hostable service host).  
++ The website build copies a Configuration folder into Arriba.Web\configuration and then creates a JavaScript "bundle" which contains the site logic along with your configuration (your theme color, site name, custom details views, and so on).
 
 To Build the Arriba Engine:  
 `elfie-arriba\Arriba\Build.cmd`
