@@ -1,6 +1,6 @@
 ### Install Dependencies
 + Install Visual Studio 2017 [Community, Enterprise]
-+ Install Node.js [https://npmjs.com]
++ Install Node.js [https://nodejs.org/en/]
 
 ### Enlist in the elfie-arriba Repo  
 `git clone https://www.github.com/Microsoft/elfie-arriba`
