@@ -9,7 +9,7 @@ To Build XForm:
 
 
 To Run XForm:
-  - Build XForm or get the latest Release, and add the binaries to your system path.
+  - Build XForm or get the latest [Release](https://github.com/Microsoft/elfie-arriba/releases), and add the binaries to your system path.
   - Choose a local folder to hold the XForm database. 
   - Unzip XForm\XForm.Test\SampleDatabase.zip to use as a sample.
   - To add tabular data, run 'XForm add WebRequest.csv WebRequest Full'
