@@ -12,7 +12,7 @@ To Run XForm:
   - Build XForm or get the latest [Release](https://github.com/Microsoft/elfie-arriba/releases), and add the binaries to your system path.
   - Choose a local folder to hold the XForm database. 
   - Unzip XForm\XForm.Test\SampleDatabase.zip to use as a sample.
-  - To add tabular data, run 'XForm add WebRequest.csv WebRequest Full'
+  - To add tabular data, run 'XForm add WebRequest.csv WebRequest Full'.
       The raw data will be copied to Source\WebRequest\Full\YYYY.MM.DD HH.MM.SSZ\WebRequest.csv
   - To build a binary format version of the data, run 'XForm build WebRequest'
   - To browse via the Web UI, open an *elevated* prompt, run 'XForm http', and browse to 'http://localhost:5073'
