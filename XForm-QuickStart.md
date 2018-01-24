@@ -23,6 +23,7 @@ To Run XForm:
 
 
 XForm Basics:
+
   XForm works with data as files in the local file system, a file share, or in cloud storage. Data is cached locally in a 'root' folder.
   XForm imports and exports data in tabular formats [CSV, TSV, and tabular JSON], or you can implement your own readers and writers. Tabular data is stored in the **Source** folder.
   XForm converts tabular data into a binary format to provide faster search and processing. Only columns the query requires are downloaded and loaded. Binary format tables are stored in the **Table** folder by table name.
