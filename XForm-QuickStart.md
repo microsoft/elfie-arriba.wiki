@@ -1,14 +1,15 @@
 XForm is a C# data engine, offering breakthrough performance, an easy model for composable, versioned, trustworthy data processing, and an instant search and exploration experience with comprehensive IntelliSense.
 
 To Build XForm:
-  - Install NPM from https://nodejs.org/en/download/
+  - Install Visual Studio 2017 Community+, Install NPM from https://nodejs.org/en/download/
   - In XForm.Web, run 'npm install'
   - In XForm, run '..\.nuget\NuGet.exe restore XForm.sln'
   - In XForm, run 'Build.cmd'
-  - Add the XForm\bin\x64\Release folder to your system path.
+  - The build outputs are placed in XForm\bin\x64\Release.
 
 
 To Run XForm:
+  - Build XForm or get the latest Release, and add the binaries to your system path.
   - Choose a local folder to hold the XForm database. 
   - Unzip XForm\XForm.Test\SampleDatabase.zip to use as a sample.
   - To add tabular data, run 'XForm add WebRequest.csv WebRequest Full'
