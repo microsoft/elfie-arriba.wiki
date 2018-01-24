@@ -24,11 +24,11 @@ To Run XForm:
 
 XForm Basics:
 
-  XForm works with data as files in the local file system, a file share, or in cloud storage. Data is cached locally in a 'root' folder.
-  XForm imports and exports data in tabular formats [CSV, TSV, and tabular JSON], or you can implement your own readers and writers. Tabular data is stored in the **Source** folder.
-  XForm converts tabular data into a binary format to provide faster search and processing. Only columns the query requires are downloaded and loaded. Binary format tables are stored in the **Table** folder by table name.
-  XForm queries are written in a language called 'XQL', and are stored in the **Config** and **Query** folders.
-  Queries in the Config folder will have a binary format table with a matching name created with the results.
-  Queries in the Query folder will run dynamically only.
-  Queries begin with 'read <TableName>', which can read a tabular source or the results of any other query or config.
-  XForm provides comprehensive IntelliSense in the Web UX or the interactive command line.
+  - XForm works with data as files in the local file system, a file share, or in cloud storage. Data is cached locally in a 'root' folder.
+  - XForm imports and exports data in tabular formats [CSV, TSV, and tabular JSON], or you can implement your own readers and writers. Tabular data is stored in the **Source** folder.
+  - XForm converts tabular data into a binary format to provide faster search and processing. Only columns the query requires are downloaded and loaded. Binary format tables are stored in the **Table** folder by table name.
+  - XForm queries are written in a language called 'XQL', and are stored in the **Config** and **Query** folders.
+  - Queries in the Config folder will have a binary format table with a matching name created with the results.
+  - Queries in the Query folder will run dynamically only.
+  - Queries begin with 'read <TableName>', which can read a tabular source or the results of any other query or config.
+  - XForm provides comprehensive IntelliSense in the Web UX or the interactive command line.
