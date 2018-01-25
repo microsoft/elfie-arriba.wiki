@@ -1,5 +1,5 @@
 The XForm.exe http server can serve remote requests.
-Make sure to do this only for data that anyone should have access to; for user restricted access, host XForm in IIS.
+**Make sure to do this only for data that anyone should have access to**; for user restricted access, host XForm in IIS.
 
 To enable remote access, run elevated:
 
