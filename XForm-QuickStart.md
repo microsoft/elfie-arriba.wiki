@@ -1,4 +1,4 @@
-XForm is a C# data engine offering breakthrough performance, an easy model for composeable, versioned, trustworthy data processing, and an instant search and exploration experience with comprehensive IntelliSense.
+XForm is a C# data engine offering breakthrough performance, an easy model for composeable and versioned data processing, and an instant search and exploration experience with comprehensive IntelliSense.
 
 To Build XForm:
   - Install Visual Studio 2017 Community+, including the 'Desktop development with C++' workload and the 'Windows 10 SDK (10.0.15063.0) for Desktop component.
