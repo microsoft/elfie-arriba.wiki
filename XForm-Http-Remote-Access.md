@@ -14,7 +14,8 @@ To disable remote access, run:
     netsh advfirewall firewall delete rule name="XForm 5073"
 
 
-To host in IIS:
+## To host in IIS
+
 On the Server:
   - Open an elevated prompt on the Web Server.
   - Run "PowerShell -File [XFormEnlistment]\XForm\XForm.IIS\Install.IIS.ps1"
