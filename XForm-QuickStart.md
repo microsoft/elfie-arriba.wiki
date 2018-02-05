@@ -4,7 +4,7 @@ To Build XForm:
   - Install Visual Studio 2017 Community+, including the 'Desktop development with C++' workload and the 'Windows 10 SDK (10.0.15063.0) for Desktop component.
   - Install NPM from https://nodejs.org/en/download/
   - In XForm.Web, run 'npm install'
-  - In XForm, run '..\.nuget\NuGet.exe restore XForm.sln'
+  - In XForm, run '..\\.nuget\NuGet.exe restore XForm.sln'
   - In XForm, run 'Build.cmd'
   - The build outputs are placed in XForm\bin\x64\Release.
 
