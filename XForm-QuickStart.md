@@ -1,32 +1,49 @@
-XForm is a C# data engine offering breakthrough performance, composable data processing, moment-in-time versioned reports across sources, and an instant search and exploration experience with comprehensive IntelliSense.
+XForm makes it easy to explore and manipulate big data sets on your own computer. XForm's web interface helps you understand your data and build queries quickly with great IntelliSense and as-you-type feedback. You can save queries and build them on top of each other. You can keep multiple snapshots of each table and easily request historical results as of a past moment in time. Export your results as TSV or CSV files again quickly from the web interface or from the command line.
 
-To Build XForm:
-  - Install Visual Studio 2017 Community+, including the 'Desktop development with C++' workload and the 'Windows 10 SDK (10.0.15063.0) for Desktop component.
-  - Install NPM from https://nodejs.org/en/download/
-  - In XForm.Web, run 'npm install'
-  - In XForm, run '..\\.nuget\NuGet.exe restore XForm.sln'
-  - In XForm, run 'Build.cmd'
-  - The build outputs are placed in XForm\bin\x64\Release.
+## Install XForm
+- Unzip the latest [Release](https://github.com/Microsoft/elfie-arriba/releases) to a new folder, or [build XForm](https://github.com/Microsoft/elfie-arriba/wiki/XForm-Build)
+- Unzip [SampleDatabase.zip](https://github.com/Microsoft/elfie-arriba/raw/master/XForm/XForm.Test/SampleDatabase.zip) for sample data.
+- Add XForm to your System Path to run it easily from anywhere.
 
+## Import Data
+An XForm 'database' is just a folder in the file system. CSV or TSV input data, tables in XForm's own binary format, queries, and generated reports are all just files in the folder. XForm can also use a file share or cloud storage as a database.
 
-To Run XForm:
-  - Build XForm or get the latest [Release](https://github.com/Microsoft/elfie-arriba/releases), and add the binaries to your system path.
-  - Choose a local folder to hold the XForm database. 
-  - Unzip XForm\XForm.Test\SampleDatabase.zip to use as a sample.
-  - To add tabular data, run 'XForm add WebRequest.csv WebRequest Full'.
-      The raw data will be copied to Source\WebRequest\Full\YYYY.MM.DD HH.MM.SSZ\WebRequest.csv
-  - To build a binary format version of the data, run 'XForm build WebRequest'
-  - To browse via the Web UI, open an *elevated* prompt, run 'XForm http', and browse to 'http://localhost:5073'
-  - In the Web UI, try the following query:
-      read WebRequest
-      where [HttpStatus] != "200" AND [HttpMethod] = "POST"
-  - Type 'WebRequest.FailedPosts' in the name field at the top left and click Save.
-  - To get this query result as a CSV, click 'CSV' from the Web UI or run "xform build WebRequest.FailedPosts csv" 
+- Open a Command Prompt
+- Go to the folder you'd like to use as your local database.
+```
+    XForm add WebRequest.Full.20171201.r5.n1000.csv WebRequest
+```
+XForm copies the CSV to "Source\WebRequest\Full\2017.12.01 00.00.00Z\WebRequest.Full.20171201.r5.n1000.csv". This means XForm sees one version of the 'WebRequest' table, which is current from 2017-12-01 forward.
 
+## Explore Data
+XForm provides a great web interface for exploring your data. You can run it on your own computer or host it on a server to share with a team.
+- From the command prompt in your database folder, run:
+```
+    XForm web
+```
+- Open a browser and go to 'http://localhost:5073'. You may want to bookmark this site.
+- Change the Query to:
+```
+    read WebRequest
+    where [ClientBrowser]: "Edge" AND [HttpStatus] != "200"
+```
+- Click 'CSV' in the top right to download the results as a CSV
+- On the top left, type a query name (Edge.FailedRequests) and click 'Save' to save this as a query.
 
-XForm Basics:
+## Export Results
+You can explore data in the Web interface or have XForm build tabular outputs from the command prompt.
+- From the command prompt in your database folder, run:
+```
+    XForm build Edge.FailedRequests tsv
+```
+- This will build a TSV of your query results.
+- To export data as of a past moment in time, run:
+```
+    XForm build Edge.FailedRequests tsv "2017-12-01 18:30:15"
+```
 
-  - XForm works with data as files in the local file system, a file share, or in cloud storage. Data is cached locally in a 'root' folder.
+## XForm Basics
+An XForm 'database' is just a folder in the file system. XForm can also work with data on file shares or in cloud storage.
   - XForm imports and exports data in tabular formats [CSV, TSV, and tabular JSON], or you can implement your own readers and writers. Tabular data is stored in the **Source** folder.
   - XForm converts tabular data into a binary format to provide faster search and processing. Only columns the query requires are downloaded and loaded. Binary format tables are stored in the **Table** folder by table name.
   - XForm queries are written in a language called 'XQL', and are stored in the **Config** and **Query** folders.
