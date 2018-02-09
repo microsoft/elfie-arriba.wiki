@@ -1,4 +1,9 @@
-XForm makes it easy to explore and manipulate big data sets on your own computer. XForm's web interface helps you understand your data and build queries quickly with great IntelliSense and as-you-type feedback. You can save queries and build them on top of each other. You can keep multiple snapshots of each table and easily request historical results as of a past moment in time. Export your results as TSV or CSV files again quickly from the web interface or from the command line.
+XForm makes it easy to explore and manipulate big data sets on your own computer. 
+
+- Understand your data quickly with IntelliSense and as-you-type feedback in an elegant web interface. 
+- Save queries and build them on top of each other to break down big conversions into simple parts. 
+- Get results for any query "as of" any past moment in time.
+- Export results as TSV or CSV files easily to use elsewhere.
 
 ## Install XForm
 - Unzip the latest [Release](https://github.com/Microsoft/elfie-arriba/releases) to a new folder, or [build XForm](https://github.com/Microsoft/elfie-arriba/wiki/XForm-Build)
