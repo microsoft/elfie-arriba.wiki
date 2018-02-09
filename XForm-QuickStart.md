@@ -7,6 +7,7 @@ XForm makes it easy to explore and manipulate big data sets on your own computer
 - 'Branch' a database quickly to try out unofficial data or queries safely.
 - Use one language for data processing, exploration, and reporting.
 
+[[https://github.com/Microsoft/elfie-arriba/blob/master/images/XForm_WebUI.PNG|alt=XForm Web Interface]]
 
 ## Install XForm
 - Unzip the latest [Release](https://github.com/Microsoft/elfie-arriba/releases) to a new folder, or [build XForm](https://github.com/Microsoft/elfie-arriba/wiki/XForm-Build)
