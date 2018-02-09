@@ -1,7 +1,7 @@
 XForm makes it easy to explore and manipulate big data sets on your own computer or as a service. 
 
 - Understand your data quickly with IntelliSense and as-you-type feedback in a beautiful web interface. 
-- Save queries and build them on top of each other to break down big conversions into simple parts. 
+- Save queries and build them on top of each other to break down complex logic into simple steps. 
 - Get results for any query "as of" any past moment in time.
 - Export results as TSV or CSV easily to use elsewhere.
 - 'Branch' a database quickly to try out unofficial data or queries safely.
