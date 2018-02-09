@@ -1,4 +1,4 @@
-XForm makes it easy to explore and manipulate big data sets on your own computer or as a hosted service. 
+XForm makes it easy to explore and manipulate big data sets on your own computer or as a service. 
 
 - Understand your data quickly with IntelliSense and as-you-type feedback in a beautiful web interface. 
 - Save queries and build them on top of each other to break down big conversions into simple parts. 
