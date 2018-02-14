@@ -1,11 +1,11 @@
-XForm makes it easy to explore and manipulate big data sets on your own computer or as a service. 
+XForm is an easy to use big data exploration tool.
 
-- Understand your data quickly with IntelliSense and as-you-type feedback in a beautiful web interface. 
-- Save queries and build them on top of each other to break down complex logic into simple steps. 
-- Get results for any query "as of" any past moment in time.
+- Explore millions of rows on your laptop with as-you-type feedback in a beautiful web interface.
+- Publish the same queries to run as data processing or reporting steps to run in the cloud where your data lives.
 - Export results as TSV or CSV easily to use elsewhere.
-- 'Branch' a database quickly to try out unofficial data or queries safely.
-- Use one language for data processing, exploration, and reporting.
+- Save queries and build them on top of each other to break down complex logic into simple steps. 
+- 'Branch' a production database locally to test new queries or data safely and without a full-size second database.
+- Extend the query language in C# for things hard to express in queries.
 
 [[https://github.com/Microsoft/elfie-arriba/blob/master/images/XForm_WebUI.PNG|alt=XForm Web Interface]]
 
